@@ -1,32 +1,39 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Gowtham%20V&fontSize=48&fontColor=ffffff&animation=fadeIn" width="100%" />
+# Gowtham V
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=635BFF&center=true&vCenter=true&width=750&lines=AI+Engineer+Enthusiast;AI+%26+ML+Developer;Agentic+AI+%7C+RAG+%7C+LLM+Integration;n8n+Workflow+Automation+Developer" alt="Typing SVG" />
+### AI Engineer | Automation Engineer
+
+Building intelligent AI systems, agentic workflows, RAG applications, and business process automations.
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=gowtham-v-data&label=PROFILE%20VIEWS&color=0e75b6&style=flat" alt="Profile Views" />
+<a href="https://github.com/gowtham-v-data">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/gowtham-v-705161292/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://gowtham-v-data.github.io/final-portfolio/">
+  <img src="https://img.shields.io/badge/Portfolio-635BFF?style=flat-square&logo=googlechrome&logoColor=white" />
+</a>
+<a href="https://leetcode.com/u/gowtham05-hunter/">
+  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=white" />
+</a>
 
 <br/><br/>
 
-<a href="https://github.com/gowtham-v-data">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-<a href="https://www.linkedin.com/in/gowtham-v-705161292/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="mailto:gowslm2005@gmail.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
-<a href="https://gowtham-v-data.github.io/final-portfolio/">
-<img src="https://img.shields.io/badge/Portfolio-635BFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
-</a>
+<img src="https://skillicons.dev/icons?i=python,java,js,ts,react,nodejs,git,docker" />
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=gowtham-v-data&label=Profile%20Views&color=635BFF&style=flat-square" />
 
 </div>
 
 ---
+
 
 ## 📌 Navigation
 
