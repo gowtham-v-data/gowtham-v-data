@@ -15,7 +15,7 @@ Building intelligent AI systems, agentic workflows, RAG applications, and busine
 <a href="https://www.linkedin.com/in/gowtham-v-705161292/">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
 </a>
-<a href="https://gowtham-v-data.github.io/final-portfolio/">
+<a href="https://gowtham-v-data.github.io/gowthamv-portfolio/">
   <img src="https://img.shields.io/badge/Portfolio-635BFF?style=flat-square&logo=googlechrome&logoColor=white" />
 </a>
 <a href="https://leetcode.com/u/gowtham05-hunter/">
